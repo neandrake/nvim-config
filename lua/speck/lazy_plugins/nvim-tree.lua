@@ -8,7 +8,9 @@ return {
 
     config = function()
         require('nvim-tree').setup {
-            sort_by = "case_sensitive",
+            sort = {
+                sorter = "case_sensitive",
+            },
 
             -- Turn off hijacking netrw behaviors as it interferes with `persist` plugin
             -- saving and restoring state of the session.
